@@ -1,0 +1,10 @@
+kpi,value,unit,calculation
+total_orders,119557485,orders,"sum(num_orders) after both many-to-one joins"
+weekly_mean_orders,824534.3793103448,orders_per_observed_week,"mean of 145 rows in weekly.csv, aggregated by week"
+weekly_min_orders,380065,orders,"minimum weekly num_orders in weekly.csv"
+weekly_max_orders,1303457,orders,"maximum weekly num_orders in weekly.csv"
+revenue,31922771040.11,checkout_price_times_orders,"sum(checkout_price * num_orders); 0 base-price rows: 0"
+mean_discount_pct,5.719500266215987,percent,"mean((base_price - checkout_price) / base_price * 100) for base_price > 0"
+any_promotion_pct,14.822975897386472,percent,"rows with emailer_for_promotion = 1 or homepage_featured = 1"
+emailer_for_promotion_pct,8.115247465764828,percent,"rows with emailer_for_promotion = 1"
+homepage_featured_pct,10.919990888143197,percent,"rows with homepage_featured = 1"
